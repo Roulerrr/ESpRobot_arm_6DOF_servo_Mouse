@@ -10,8 +10,8 @@ Servo servos[6];
 
 int servoPins[6] = {13, 12, 14, 27, 26, 25};
 
-const char* ssid = "OPPO A53";
-const char* password ="0825680994";
+const char* ssid = "";
+const char* password ="";
 
 
 
