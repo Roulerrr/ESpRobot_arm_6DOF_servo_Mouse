@@ -85,7 +85,7 @@ void handelRoot() {
         width: 220px;
         height: 220px;
         background: #020617;
-        border-radius: 50%;
+        border-radius: 100%;
         position: relative;
         touch-action: none;
         margin: 20px auto;
